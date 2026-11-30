@@ -4,7 +4,7 @@ import { build } from 'esbuild';
 import { T, CONTACT, NI_GRADES, NI_COLS, NI_TOP, NI_CHEM, TI_COLS_TOP, TI_TOP, TI_COLS, TI_CHEM, ZTN, PARTNERS } from './src/content.mjs';
 
 const OUT = path.resolve('dist');
-const BASE_URL = process.env.BASE_URL || 'https://zavars296-cyber.github.io/multiflex/';
+const BASE_URL = process.env.BASE_URL || 'https://powdermet.vercel.app/';
 const V = Date.now().toString(36);
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
